@@ -1,10 +1,56 @@
-# Expenses-chart-component-BR reponsive challange ↗️
-## Welcome! 👋
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues. 🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![image](https://user-images.githubusercontent.com/94203956/169941141-cf6d5a5d-e61c-46f7-8ef2-e2a8a401f3ce.png)
-📱
-![image](https://user-images.githubusercontent.com/94203956/169941178-f66dbe38-5377-4ce0-885e-f891c384d468.png)
-🖥️
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese 💪
+<h1 align="center">Expenses Chart Component — PT-BR</h1>
+
+<p align="center"><strong>A seven-day spending chart with amounts revealed on hover.</strong></p>
+
+<p align="center">
+  <a href="https://gustavovitors.github.io/Expenses-chart-component/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Expenses-chart-component">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/expenses-chart-component-e7yJBUdjwt">Frontend Mentor Challenge</a>
+</p>
+
+[![Expenses Chart Component in Brazilian Portuguese on desktop and mobile](docs/expenses-chart-component-showcase.png)](https://gustavovitors.github.io/Expenses-chart-component/)
+
+## Overview
+
+The dashboard places the current balance above a bar chart and compares the monthly total with the previous month. The amounts are fixed in the page markup.
+
+## Features
+
+- Hover over a bar to see the amount for that day.
+- Compare the highlighted midweek bar with the six coral bars and the summary below them.
+
+## Built With
+
+**HTML** · **CSS** · **SCSS**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Expenses-chart-component/) · [View the source on GitHub](https://github.com/GustavoVitorS/Expenses-chart-component)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `css/main.css` | Stylesheet loaded by the page |
+| `css/main.scss` | Sass entry point |
+| `images/` | Visual assets |
+| `docs/expenses-chart-component-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Expenses-chart-component.git
+cd Expenses-chart-component
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled.
+
+To change the styling, edit `css/main.scss` or its imports and compile the result to `css/main.css` with Sass.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/expenses-chart-component-e7yJBUdjwt).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-11)
